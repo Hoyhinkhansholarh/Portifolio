@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Oyinkansola Favour | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">Oyin<span>Design</span></div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#portfolio">Portfolio</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-actions">
+      <button class="dark-toggle">🌙</button>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section id="home" class="hero fade-in">
+    <div class="hero-text">
+      <h1>Hi, I'm <span>Oyinkansola</span></h1>
+      <p>I craft beautiful, user-friendly websites and apps.</p>
+      <button onclick="scrollToSection('portfolio')">See My Work</button>
+    </div>
+    <div class="hero-img">
+      <img src="images/hero.png" alt="Oyinkansola Design">
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="portfolio fade-in">
+    <h2>My Projects</h2>
+    <div class="portfolio-grid">
+      <div class="card">
+        <img src="images/project1.png" alt="Project 1">
+        <h3>FoodA App</h3>
+        <p>Food ordering and delivery app concept for Ekiti.</p>
+      </div>
+      <div class="card">
+        <img src="images/project2.png" alt="Project 2">
+        <h3>DeHairSentials</h3>
+        <p>Hair salon booking and product platform.</p>
+      </div>
+      <div class="card">
+        <img src="images/project3.png" alt="Project 3">
+        <h3>K-Journal</h3>
+        <p>K-Drama themed social app for fans.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about" class="about fade-in">
+    <h2>About Me</h2>
+    <div class="about-content">
+      <img src="images/about.png" alt="Oyinkansola">
+      <p>
+        I’m a Microbiology graduate and passionate UI/UX + Product Designer.
+        I love blending science with creativity to design impactful solutions
+        that help businesses and users connect meaningfully.
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="contact fade-in">
+    <h2>Contact Me</h2>
+    <form id="contactForm">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" required></textarea>
+      <button type="submit">Send Message</button>
+    </form>
+    <p id="formMessage"></p>
+  </section>
+
+  <footer>
+    <p>© 2025 Oyinkansola Favour | Designed with ❤</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
